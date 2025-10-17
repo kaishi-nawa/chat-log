@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>内部チャットログ #024</title>
+  <style>
+    body {
+      background-color: #000;
+      color: #00ff99;
+      font-family: "Courier New", monospace;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .terminal {
+      border: 2px solid #00ff99;
+      border-radius: 8px;
+      padding: 15px;
+      max-width: 600px;
+      margin: 0 auto;
+      box-shadow: 0 0 10px #00ff99;
+    }
+
+    .line {
+      margin-bottom: 10px;
+    }
+
+    .user {
+      color: #00ffff;
+    }
+
+    .system {
+      color: #ff6666;
+    }
+
+    .timestamp {
+      color: #888;
+      font-size: 0.8em;
+    }
+
+    @keyframes blink {
+      50% { opacity: 0; }
+    }
+
+    .cursor {
+      animation: blink 1s infinite;
+    }
+  </style>
+</head>
+<body>
+  <div class="terminal">
+    <div class="line system">[SYSTEM] <span class="timestamp">2025-03-02 23:14</span></div>
+    <div class="line">内部通信ログ #024 を再生します...</div>
+    <div class="line user">津崎: 反応がない。三上、そっちは？</div>
+    <div class="line user">三上: …ノイズだけだ。</div>
+    <div class="line user">野上: センサー、全部落ちた。こんなの初めて。</div>
+    <div class="line system">[ALERT] Data fragment lost (対象: 被験体004)</div>
+    <div class="line user">月島: いや、待て。あの音、聞こえるか？</div>
+    <div class="line user">宜野: ……嘘でしょ。</div>
+    <div class="line user">手嶋: ログ、止めろ。すぐに。</div>
+    <div class="line system">[END OF RECORDING]</div>
+    <div class="line cursor">▮</div>
+  </div>
+</body>
+</html>
